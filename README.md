@@ -51,7 +51,7 @@ The framework packages used in this project are free and open-source. Gemini API
 Clone the repository, then run the remaining commands from the repository root. Replace the placeholder with the repository's Git URL:
 
 ```bash
-git clone https://github.com/Sancharisingh/AvatarAI
+git clone https://github.com/Sancharisingh/AvatarAI.git
 cd AvatarAI
 ```
 
